@@ -1,16 +1,28 @@
-## Hi there 👋
+# Telmo Machado
 
-<!--
-**telmocmachado/telmocmachado** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Electrical Engineer | MSc in Physics and Astronomy | PhD Candidate in Astrophysics**
 
-Here are some ideas to get you started:
+Scientific Instrumentation · Radio Astronomy · Digital Signal Processing · Software Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+English | [Português (Brasil)](README.pt-BR.md)
+
+---
+
+## Research & Development
+
+| Area | Category | Scope |
+| :--- | :--- | :--- |
+| Operating Systems | **OSGadgets** | Linux, Windows, WSL, system integration and optimization. |
+| Radio Astronomy | **VTA** | Radio astronomy, interferometry and astronomical instrumentation. |
+| Scientific Instrumentation | **SciInstr** | SDR, frequency synthesis, PLL, data acquisition and signal processing. |
+| Electrical Engineering | **ElecEng** | Electronics, automation, embedded systems and electrical systems. |
+| Science & Education | **SciEdu** | Physics, mathematics, astronomy education and educational simulations. |
+| Personal Projects & Experiments | **Experiments** | Personal projects, prototypes and technological experimentation. |
+
+---
+
+## Portfolio
+
+This profile brings together areas of technical and scientific interest and development. Public projects will be added to the portfolio as they become available.
+
+*Engineering, Science and Technology.*
